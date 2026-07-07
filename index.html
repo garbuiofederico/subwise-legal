@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subwise — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #121212; }
+    a { color: #8ab4f8; }
+    hr { border-color: #333; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 2em; }
+  ul { padding-left: 1.25em; }
+  li { margin-bottom: 0.5em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid #ddd; vertical-align: top; }
+  @media (prefers-color-scheme: dark) { th, td { border-color: #333; } }
+  th { font-weight: 600; }
+  .contact { background: #f5f5f5; padding: 16px; border-radius: 8px; margin-top: 2em; }
+  @media (prefers-color-scheme: dark) { .contact { background: #1e1e1e; } }
+</style>
+</head>
+<body>
+
+<h1>Subwise Privacy Policy</h1>
+<p class="updated">Last updated: July 7, 2026</p>
+
+<p>Subwise ("we", "our", "the app") is a subscription-tracking app. This policy explains what information we collect, why, and how you can control it. Subwise never asks for or connects to your bank account — you enter your subscriptions manually.</p>
+
+<h2>1. Information we collect</h2>
+<table>
+  <tr><th>Data</th><th>Why we collect it</th></tr>
+  <tr><td>Email address, display name</td><td>Create and identify your account (via Google Sign-In or email/password)</td></tr>
+  <tr><td>Subscription details you enter (name, amount, currency, billing cycle, renewal date, category, optional note)</td><td>The core function of the app — tracking what you pay for and reminding you before renewals</td></tr>
+  <tr><td>Device push notification token</td><td>Send you renewal reminders and related notifications</td></tr>
+  <tr><td>Account activity timestamps</td><td>Basic app functionality (e.g., knowing when a subscription was added)</td></tr>
+</table>
+
+<p>We do not collect your location, contacts, photos, or any bank/payment account information. We do not use advertising trackers.</p>
+
+<h2>2. How your data is processed</h2>
+<p>Subwise is built on Google Firebase (Authentication, Firestore database, Cloud Messaging, Cloud Functions). Your account and subscription data is stored on Google Cloud infrastructure.</p>
+<p>When you type a subscription name (and optional note) that our local suggestions don't recognize, that text is sent to Anthropic's Claude API to suggest a category (e.g., "streaming", "software"). Only the subscription name and note you typed are sent — never your email, financial totals, or any other account data.</p>
+<p>Because these providers operate globally, your data may be processed on servers outside your country, including the United States. Both Google and Anthropic maintain their own data protection safeguards for this kind of processing.</p>
+
+<h2>3. Your rights</h2>
+<ul>
+  <li><strong>Access:</strong> you can see all your data directly in the app.</li>
+  <li><strong>Correction:</strong> edit or delete any subscription at any time from within the app.</li>
+  <li><strong>Deletion:</strong> email us (see below) to request full deletion of your account and all associated data. We currently handle deletion requests manually and will complete them within 30 days.</li>
+  <li><strong>Portability:</strong> email us and we'll send you your data in a standard format.</li>
+</ul>
+
+<h2>4. Data retention</h2>
+<p>We keep your data for as long as your account is active. If you request account deletion, we remove your data as described above.</p>
+
+<h2>5. Security</h2>
+<p>Access to your data is restricted by database security rules so that only you can read or write your own subscriptions and profile — not even other Subwise users can see your data.</p>
+
+<h2>6. Children's privacy</h2>
+<p>Subwise is not directed at children, and we do not knowingly collect data from anyone under 16.</p>
+
+<h2>7. Changes to this policy</h2>
+<p>If we make material changes to this policy, we'll update the date above and, where appropriate, notify you in the app.</p>
+
+<div class="contact">
+  <h2 style="margin-top:0">Contact us</h2>
+  <p>Questions about this policy, or want to request access/correction/deletion of your data? Email:</p>
+  <p><strong><a href="mailto:garbuio.federico@gmail.com">garbuio.federico@gmail.com</a></strong></p>
+</div>
+
+</body>
+</html>
